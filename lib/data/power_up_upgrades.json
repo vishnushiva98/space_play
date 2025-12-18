@@ -1,0 +1,277 @@
+{
+  "powerUps": [
+    {
+      "id": "bullet",
+      "displayName": "Bullet",
+      "stackToLevel": 5,
+      "maxLevel": 20,
+      "levels": [
+        {
+          "level": 1,
+          "stackThreshold": 5,
+          "name": "Basic Rounds",
+          "gameplay": { "damageMultiplier": 1.0, "projectileSpeed": 1.0, "projectileCount": 1, "special": [] },
+          "visual": { "colorHex": "#FFFFFF", "projectileSprite": "bullet_basic", "trail": "none", "particle": "tiny_spark", "size": 1.0, "glowIntensity": 0.05 },
+          "audio": { "fireSfx": "shot_small", "upgradeSfx": "upgrade_ping_low" },
+          "notes": "Standard single bullet."
+        },
+        {
+          "level": 2,
+          "stackThreshold": 10,
+          "name": "Tinted Rounds",
+          "gameplay": { "damageMultiplier": 1.05, "projectileSpeed": 1.02, "projectileCount": 1, "special": [] },
+          "visual": { "colorHex": "#CFE8FF", "projectileSprite": "bullet_tinted", "trail": "short_fade", "particle": "spark_small", "size": 1.05, "glowIntensity": 0.08 },
+          "audio": { "fireSfx": "shot_small", "upgradeSfx": "upgrade_ping" },
+          "notes": "Slight color tint and small trail."
+        },
+        {
+          "level": 3,
+          "stackThreshold": 15,
+          "name": "High-Vel Rounds",
+          "gameplay": { "damageMultiplier": 1.08, "projectileSpeed": 1.15, "projectileCount": 1, "special": [] },
+          "visual": { "colorHex": "#A7E0FF", "projectileSprite": "bullet_fast", "trail": "short_streak", "particle": "spark_small", "size": 1.05, "glowIntensity": 0.09 },
+          "audio": { "fireSfx": "shot_fast", "upgradeSfx": "upgrade_ping" },
+          "notes": "Faster bullets, brighter trail."
+        },
+        {
+          "level": 4,
+          "stackThreshold": 20,
+          "name": "Twin Rounds",
+          "gameplay": { "damageMultiplier": 1.1, "projectileSpeed": 1.1, "projectileCount": 2, "special": [] },
+          "visual": { "colorHex": "#7FD4FF", "projectileSprite": "bullet_twin", "trail": "double_streak", "particle": "spark_medium", "size": 1.05, "glowIntensity": 0.11 },
+          "audio": { "fireSfx": "shot_dual", "upgradeSfx": "upgrade_ping_med" },
+          "notes": "Fires two linked projectiles."
+        },
+        {
+          "level": 5,
+          "stackThreshold": 25,
+          "name": "Blue Laser",
+          "gameplay": { "damageMultiplier": 1.2, "projectileSpeed": 1.2, "projectileCount": 1, "special": ["laser"] },
+          "visual": { "colorHex": "#00BFFF", "projectileSprite": "laser_blue", "trail": "laser_beam", "particle": "laser_spark", "size": 1.2, "glowIntensity": 0.2 },
+          "audio": { "fireSfx": "laser_shot", "upgradeSfx": "upgrade_laser" },
+          "notes": "Bullets become a focused blue laser beam."
+        },
+        {
+          "level": 6,
+          "stackThreshold": 30,
+          "name": "Split Laser",
+          "gameplay": { "damageMultiplier": 1.25, "projectileSpeed": 1.15, "projectileCount": 2, "special": ["laser","split"] },
+          "visual": { "colorHex": "#00CFFF", "projectileSprite": "laser_split", "trail": "laser_split_trail", "particle": "laser_spark_med", "size": 1.2, "glowIntensity": 0.24 },
+          "audio": { "fireSfx": "laser_split", "upgradeSfx": "upgrade_laser_med" },
+          "notes": "Laser splits into two beams."
+        },
+        {
+          "level": 7,
+          "stackThreshold": 35,
+          "name": "Charged Beam",
+          "gameplay": { "damageMultiplier": 1.35, "projectileSpeed": 1.1, "projectileCount": 1, "special": ["beam"] },
+          "visual": { "colorHex": "#00E0FF", "projectileSprite": "beam_charge", "trail": "beam_core", "particle": "beam_glow", "size": 1.3, "glowIntensity": 0.28 },
+          "audio": { "fireSfx": "beam_charge", "upgradeSfx": "upgrade_beam" },
+          "notes": "Charged beam with focused hit."
+        },
+        {
+          "level": 8,
+          "stackThreshold": 40,
+          "name": "Ion Burst",
+          "gameplay": { "damageMultiplier": 1.45, "projectileSpeed": 1.05, "projectileCount": 3, "special": ["split","piercing"] },
+          "visual": { "colorHex": "#66FFF2", "projectileSprite": "ion_burst", "trail": "ion_trail", "particle": "ion_particles", "size": 1.25, "glowIntensity": 0.32 },
+          "audio": { "fireSfx": "ion_shot", "upgradeSfx": "upgrade_ion" },
+          "notes": "Multi-burst ion rounds that pierce light armor."
+        },
+        {
+          "level": 9,
+          "stackThreshold": 45,
+          "name": "Mag-Lock Rounds",
+          "gameplay": { "damageMultiplier": 1.6, "projectileSpeed": 1.0, "projectileCount": 3, "special": ["homing"] },
+          "visual": { "colorHex": "#77FFD1", "projectileSprite": "maglock", "trail": "mag_trail", "particle": "mag_sparks", "size": 1.25, "glowIntensity": 0.38 },
+          "audio": { "fireSfx": "maglock_shot", "upgradeSfx": "upgrade_mag" },
+          "notes": "Projectiles slightly home to nearest enemy."
+        },
+        {
+          "level": 10,
+          "stackThreshold": 50,
+          "name": "Plasma Lance",
+          "gameplay": { "damageMultiplier": 2.0, "projectileSpeed": 0.95, "projectileCount": 1, "special": ["plasma","explosive"] },
+          "visual": { "colorHex": "#FF7A7A", "projectileSprite": "plasma_lance", "trail": "plasma_tail", "particle": "plasma_scorch", "size": 1.6, "glowIntensity": 0.6 },
+          "audio": { "fireSfx": "plasma_fire", "upgradeSfx": "upgrade_plasma" },
+          "notes": "Plasma projectile that explodes on impact with AoE damage."
+        },
+        {
+          "level": 11,
+          "stackThreshold": 55,
+          "name": "Twin Plasma Cannons",
+          "gameplay": { "damageMultiplier": 2.2, "projectileSpeed": 0.95, "projectileCount": 2, "special": ["plasma","explosive"] },
+          "visual": { "colorHex": "#FFA0A0", "projectileSprite": "plasma_twin", "trail": "plasma_twin_trail", "particle": "plasma_large", "size": 1.6, "glowIntensity": 0.7 },
+          "audio": { "fireSfx": "plasma_double", "upgradeSfx": "upgrade_plasma_big" },
+          "notes": "Dual plasma cannons with staggered fire."
+        },
+        {
+          "level": 12,
+          "stackThreshold": 60,
+          "name": "Piercing Plasma",
+          "gameplay": { "damageMultiplier": 2.6, "projectileSpeed": 1.0, "projectileCount": 2, "special": ["plasma","piercing"] },
+          "visual": { "colorHex": "#FFB3B3", "projectileSprite": "plasma_pierce", "trail": "plasma_pierce_trail", "particle": "plasma_shards", "size": 1.7, "glowIntensity": 0.75 },
+          "audio": { "fireSfx": "plasma_pierce", "upgradeSfx": "upgrade_sharp" },
+          "notes": "Plasma that pierces multiple targets."
+        },
+        {
+          "level": 13,
+          "stackThreshold": 65,
+          "name": "Plasma Beam",
+          "gameplay": { "damageMultiplier": 3.0, "projectileSpeed": 0.8, "projectileCount": 1, "special": ["beam","plasma"] },
+          "visual": { "colorHex": "#FF8080", "projectileSprite": "plasma_beam", "trail": "beam_core_big", "particle": "plasma_stream", "size": 2.0, "glowIntensity": 0.9 },
+          "audio": { "fireSfx": "plasma_beam", "upgradeSfx": "upgrade_beam_big" },
+          "notes": "Continuous short beam attack that slices through units."
+        },
+        {
+          "level": 14,
+          "stackThreshold": 70,
+          "name": "Volatile Plasma",
+          "gameplay": { "damageMultiplier": 3.4, "projectileSpeed": 0.85, "projectileCount": 4, "special": ["plasma","explosive","split"] },
+          "visual": { "colorHex": "#FF6B6B", "projectileSprite": "plasma_shards", "trail": "plasma_fragment", "particle": "plasma_explode", "size": 1.8, "glowIntensity": 0.95 },
+          "audio": { "fireSfx": "plasma_vol", "upgradeSfx": "upgrade_explosion" },
+          "notes": "Splitting plasma fragments that explode into secondary explosions."
+        },
+        {
+          "level": 15,
+          "stackThreshold": 75,
+          "name": "Overcharged Nova",
+          "gameplay": { "damageMultiplier": 4.2, "projectileSpeed": 0.7, "projectileCount": 1, "special": ["area","plasma"] },
+          "visual": { "colorHex": "#FF4C4C", "projectileSprite": "nova_charge", "trail": "nova_tail", "particle": "nova_explosion", "size": 2.5, "glowIntensity": 1.0 },
+          "audio": { "fireSfx": "nova_charge", "upgradeSfx": "upgrade_nova" },
+          "notes": "A charged projectile that detonates into a powerful area-of-effect nova."
+        },
+        {
+          "level": 16,
+          "stackThreshold": 80,
+          "name": "Chain Plasma Cannon",
+          "gameplay": { "damageMultiplier": 4.8, "projectileSpeed": 0.85, "projectileCount": 3, "special": ["chain","plasma"] },
+          "visual": { "colorHex": "#FF3A3A", "projectileSprite": "plasma_chain", "trail": "chain_trail", "particle": "chain_sparks", "size": 2.0, "glowIntensity": 1.05 },
+          "audio": { "fireSfx": "chain_fire", "upgradeSfx": "upgrade_chain" },
+          "notes": "Plasma bolts that chain between targets."
+        },
+        {
+          "level": 17,
+          "stackThreshold": 85,
+          "name": "Vortex Cannon",
+          "gameplay": { "damageMultiplier": 5.5, "projectileSpeed": 0.65, "projectileCount": 1, "special": ["area","pierce_and_explode"] },
+          "visual": { "colorHex": "#FF2A2A", "projectileSprite": "vortex_core", "trail": "vortex_trail", "particle": "vortex_stream", "size": 3.0, "glowIntensity": 1.2 },
+          "audio": { "fireSfx": "vortex_fire", "upgradeSfx": "upgrade_vortex" },
+          "notes": "Slower heavy projectile that rips enemies into a small vortex before exploding."
+        },
+        {
+          "level": 18,
+          "stackThreshold": 90,
+          "name": "Singularity Shot",
+          "gameplay": { "damageMultiplier": 6.5, "projectileSpeed": 0.6, "projectileCount": 1, "special": ["area","overheat"] },
+          "visual": { "colorHex": "#FF1C1C", "projectileSprite": "singularity", "trail": "singularity_tail", "particle": "singularity_particles", "size": 3.5, "glowIntensity": 1.4 },
+          "audio": { "fireSfx": "singularity_launch", "upgradeSfx": "upgrade_singularity" },
+          "notes": "Extremely powerful, creates a small singularity on impact with lasting damage."
+        },
+        {
+          "level": 19,
+          "stackThreshold": 95,
+          "name": "Omega Plasma Array",
+          "gameplay": { "damageMultiplier": 8.0, "projectileSpeed": 0.85, "projectileCount": 6, "special": ["plasma","explosive","chain"] },
+          "visual": { "colorHex": "#FF0F0F", "projectileSprite": "omega_array", "trail": "omega_trail", "particle": "omega_burst", "size": 2.5, "glowIntensity": 1.6 },
+          "audio": { "fireSfx": "omega_burst", "upgradeSfx": "upgrade_omega" },
+          "notes": "Fires an array of high-damage plasma shots that chain and explode."
+        },
+        {
+          "level": 20,
+          "stackThreshold": 100,
+          "name": "Apotheosis Cannon",
+          "gameplay": { "damageMultiplier": 10.0, "projectileSpeed": 0.7, "projectileCount": 1, "special": ["beam","area","overheat"] },
+          "visual": { "colorHex": "#FF0000", "projectileSprite": "apotheosis_beam", "trail": "apotheosis_core", "particle": "apotheosis_supernova", "size": 5.0, "glowIntensity": 2.0 },
+          "audio": { "fireSfx": "apotheosis_fire", "upgradeSfx": "upgrade_legendary" },
+          "notes": "Ultimate: a massive beam/cannon with huge area damage and cinematic VFX."
+        }
+      ]
+    },
+    {
+      "id": "spreadShot",
+      "displayName": "Spread Shot",
+      "stackToLevel": 5,
+      "maxLevel": 20,
+      "levelTemplate": [
+        { "levelRange": "1-5",  "example": { "name": "Wide Shot", "gameplay": { "projectileCount": 3, "damageMultiplier": 1.0 }, "visual": { "colorHex": "#FFF5CC", "trail":"short_streak" } } },
+        { "levelRange": "6-10", "example": { "name": "Arc Spread", "gameplay": { "projectileCount": 5, "damageMultiplier": 1.2 }, "visual": { "colorHex": "#FFD27F", "trail":"particle_spray" } } },
+        { "levelRange": "11-15","example": { "name": "Shrapnel Array", "gameplay": { "projectileCount": 7, "damageMultiplier": 1.6, "special":["split"] }, "visual": { "colorHex": "#FF9A40", "trail":"fragment_trail" } } },
+        { "levelRange": "16-20","example": { "name": "Nova Spread", "gameplay": { "projectileCount": 11, "damageMultiplier": 2.5, "special":["explosive","area"] }, "visual": { "colorHex": "#FF6B00", "trail":"nova_wave" } } }
+      ]
+    },
+    {
+      "id": "rapidFire",
+      "displayName": "Rapid Fire",
+      "stackToLevel": 5,
+      "maxLevel": 20,
+      "levelTemplate": [
+        { "levelRange": "1-5",  "example": { "name": "Quick Tap", "gameplay": { "fireRateMultiplier": 1.1, "damageMultiplier": 0.95 }, "visual": { "colorHex": "#E8FFF3" } } },
+        { "levelRange": "6-10", "example": { "name": "Burst Mode", "gameplay": { "fireRateMultiplier": 1.4, "damageMultiplier": 1.0 }, "visual": { "colorHex": "#C7FFD9" } } },
+        { "levelRange": "11-15","example": { "name": "Hyperfire", "gameplay": { "fireRateMultiplier": 1.9, "damageMultiplier": 1.1, "special":["overheat"] }, "visual": { "colorHex": "#8EFAB0" } } },
+        { "levelRange": "16-20","example": { "name": "Bullet Storm", "gameplay": { "fireRateMultiplier": 3.0, "damageMultiplier": 1.2 }, "visual": { "colorHex": "#4FE78A" } } }
+      ]
+    },
+    {
+      "id": "shield",
+      "displayName": "Shield",
+      "stackToLevel": 5,
+      "maxLevel": 20,
+      "levelTemplate": [
+        { "levelRange": "1-5",  "example": { "name": "Minor Shield", "gameplay": { "shieldHP": 50, "rechargeRate": 1.0 }, "visual": { "colorHex": "#CDEBFF" } } },
+        { "levelRange": "6-10", "example": { "name": "Layered Shield", "gameplay": { "shieldHP": 150, "rechargeRate": 1.5 }, "visual": { "colorHex": "#9AD6FF" } } },
+        { "levelRange": "11-15","example": { "name": "Reflective Field", "gameplay": { "shieldHP": 350, "rechargeRate": 2.0, "special":["shield_bypass"] }, "visual": { "colorHex": "#6FBFFF" } } },
+        { "levelRange": "16-20","example": { "name": "Aegis Dome", "gameplay": { "shieldHP": 900, "rechargeRate": 3.0, "special":["reflect"] }, "visual": { "colorHex": "#2E9BFF" } } }
+      ]
+    },
+    {
+      "id": "speed",
+      "displayName": "Speed",
+      "stackToLevel": 5,
+      "maxLevel": 20,
+      "levelTemplate": [
+        { "levelRange": "1-5",  "example": { "name": "Quick Steps", "gameplay": { "speedMultiplier": 1.05, "duration": 6 }, "visual": { "colorHex": "#FFF1C4" } } },
+        { "levelRange": "6-10", "example": { "name": "Swift", "gameplay": { "speedMultiplier": 1.2, "duration": 8 }, "visual": { "colorHex": "#FFE08A" } } },
+        { "levelRange": "11-15","example": { "name": "Afterburner", "gameplay": { "speedMultiplier": 1.45, "duration": 10, "special":["trail"] }, "visual": { "colorHex": "#FFB94A" } } },
+        { "levelRange": "16-20","example": { "name": "Blaze Runner", "gameplay": { "speedMultiplier": 2.0, "duration": 12 }, "visual": { "colorHex": "#FF7A00" } } }
+      ]
+    },
+    {
+      "id": "damage",
+      "displayName": "Damage",
+      "stackToLevel": 5,
+      "maxLevel": 20,
+      "levelTemplate": [
+        { "levelRange": "1-5",  "example": { "name": "Sharpness", "gameplay": { "damageMultiplier": 1.1 }, "visual": { "colorHex": "#FFECEC" } } },
+        { "levelRange": "6-10", "example": { "name": "Razor", "gameplay": { "damageMultiplier": 1.4 }, "visual": { "colorHex": "#FFCACA" } } },
+        { "levelRange": "11-15","example": { "name": "Searing", "gameplay": { "damageMultiplier": 2.0, "special":["piercing"] }, "visual": { "colorHex": "#FF8C8C" } } },
+        { "levelRange": "16-20","example": { "name": "Annihilator", "gameplay": { "damageMultiplier": 3.5 }, "visual": { "colorHex": "#FF2E2E" } } }
+      ]
+    },
+    {
+      "id": "health",
+      "displayName": "Health",
+      "stackToLevel": 5,
+      "maxLevel": 20,
+      "levelTemplate": [
+        { "levelRange": "1-5",  "example": { "name": "Minor Regen", "gameplay": { "maxHPBonus": 25, "regen": 1 }, "visual": { "colorHex": "#DFFFE0" } } },
+        { "levelRange": "6-10", "example": { "name": "Steady Regen", "gameplay": { "maxHPBonus": 75, "regen": 2 }, "visual": { "colorHex": "#BFFFC0" } } },
+        { "levelRange": "11-15","example": { "name": "Vampiric", "gameplay": { "maxHPBonus": 200, "regen": 4, "special":["onHitRegen"] }, "visual": { "colorHex": "#8FFFA0" } } },
+        { "levelRange": "16-20","example": { "name": "Immortal Shell", "gameplay": { "maxHPBonus": 600, "regen": 8 }, "visual": { "colorHex": "#3FFF60" } } }
+      ]
+    },
+    {
+      "id": "magnet",
+      "displayName": "Magnet",
+      "stackToLevel": 5,
+      "maxLevel": 20,
+      "levelTemplate": [
+        { "levelRange": "1-5",  "example": { "name": "Weak Pull", "gameplay": { "magnetRadius": 40, "magnetStrength": 0.5 }, "visual": { "colorHex": "#FFF4F8" } } },
+        { "levelRange": "6-10", "example": { "name": "Collector", "gameplay": { "magnetRadius": 80, "magnetStrength": 1.0 }, "visual": { "colorHex": "#FFE0F2" } } },
+        { "levelRange": "11-15","example": { "name": "Gravity Well", "gameplay": { "magnetRadius": 140, "magnetStrength": 1.8 }, "visual": { "colorHex": "#FFB3DE" } } },
+        { "levelRange": "16-20","example": { "name": "Singularity Magnet", "gameplay": { "magnetRadius": 300, "magnetStrength": 3.0, "special":["pull_all"] }, "visual": { "colorHex": "#FF7ABF" } } }
+      ]
+    }
+  ]
+}
+

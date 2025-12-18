@@ -1,0 +1,36 @@
+name: space_shooter
+description: "A cross-platform 2D space shooter game using Flutter + Flame"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Game engine
+  flame: ^1.18.0
+  
+  # Audio
+  audioplayers: ^6.0.0
+  
+  # Settings persistence
+  shared_preferences: ^2.2.0
+  
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - lib/data/power_up_upgrades.json
+    - assets/images/sprites/
+    - assets/images/bg/
+    - assets/audio/
